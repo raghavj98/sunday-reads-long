@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from "macros.html" import card %}
+{% block main %}
+{% for issue in latest %}
+<h2>{{ issue.date | pretty }}</h2>
+{% for p in issue.picks %}{{ card(p, categories) }}{% endfor %}
+{% else %}
+<p>No reads published yet.</p>
+{% endfor %}
+{% endblock %}

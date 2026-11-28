@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% from "macros.html" import card %}
+{% block title %}{{ issue.date | pretty }} · Sunday Long Reads{% endblock %}
+{% block main %}
+<h2>{{ issue.date | pretty }}</h2>
+{% for p in issue.picks %}{{ card(p, categories) }}{% endfor %}
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "macros.html" import card %}
+{% block title %}All reads · Sunday Long Reads{% endblock %}
+{% block main %}
+<form id="filters" role="search" hidden>
+  <input id="q" type="search" placeholder="Search title, author, summary" aria-label="Search">
+  <select id="category" aria-label="Category">
+    <option value="">All categories</option>
+    {% for key, label in categories.items() %}<option value="{{ key }}">{{ label }}</option>{% endfor %}
+  </select>
+</form>
+<p id="empty" hidden>Nothing matches.</p>
+{% for issue in issues %}
+<section>
+<h2><a href="{{ root }}issues/{{ issue.date }}/">{{ issue.date | pretty }}</a></h2>
+{% for p in issue.picks %}{{ card(p, categories) }}{% endfor %}
+</section>
+{% else %}
+<p>No reads published yet.</p>
+{% endfor %}
+<script src="{{ root }}static/filter.js"></script>
+{% endblock %}

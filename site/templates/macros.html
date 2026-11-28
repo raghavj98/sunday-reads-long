@@ -1,0 +1,10 @@
+{% macro card(p, categories) %}
+<article data-category="{{ p.category }}">
+  <p class="kicker">{{ categories[p.category] }} · {{ p.reading_minutes }} min{% if p.access != 'free' %} · {{ p.access }}{% endif %}</p>
+  <h3><a href="{{ p.url }}" rel="noopener">{{ p.title }}</a></h3>
+  <p class="by">{{ p.author }} · {{ p.publication }} · {{ p.year }}</p>
+  <p>{{ p.summary }}</p>
+  {% if p.get('caveat') %}<p class="caveat"><strong>Caveat:</strong> {{ p.caveat }}</p>{% endif %}
+  {% if p.get('note') %}<p class="note"><strong>Curator's note:</strong> {{ p.note }}</p>{% endif %}
+</article>
+{% endmacro %}
