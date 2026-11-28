@@ -1,0 +1,57 @@
+date: "2026-11-27"
+picks:
+- id: trying-to-cure-my-cystic-fibrosis
+  title: Trying to Cure My Cystic Fibrosis
+  url: https://press.asimov.com/articles/cystic-fibrosis
+  author: Jacob Witten
+  publication: Asimov Press
+  year: 2026
+  category: research
+  reading_minutes: 21
+  access: free
+  summary: A researcher with a rare form of cystic fibrosis explains why current drugs cannot help people like him, and why gene therapy for the lungs is so hard. Part personal story, part research career, part biology.
+  caveat: The author has a stake in lipid nanoparticle research, including a startup, and praises work by a relative by marriage. His hopes for a cure are forecasts.
+- id: the-great-lightbulb-conspiracy
+  title: The Great Lightbulb Conspiracy
+  url: https://spectrum.ieee.org/the-great-lightbulb-conspiracy
+  author: Markus Krajewski
+  publication: IEEE Spectrum
+  year: 2014
+  category: retrospective
+  reading_minutes: 11
+  access: free
+  summary: In the 1920s, major bulb makers formed a cartel, set a 1,000-hour standard life and fined members whose bulbs missed it. Engineering, economics and the history of planned obsolescence.
+  caveat: Longer filament life generally costs efficiency, so weigh the profit-motive argument against that. The concerns about LED bulbs show a possible incentive, not proof of collusion.
+- id: gps
+  title: GPS
+  url: https://ciechanow.ski/gps/
+  author: Bartosz Ciechanowski
+  publication: Personal blog
+  year: 2022
+  category: technical
+  reading_minutes: 50
+  access: free
+  summary: An interactive explainer that builds GPS up from simple distance measurements to orbits, clock errors, relativity and signal decoding. Easy to read over several sittings.
+  caveat: The reading time is a rough estimate. The later signal sections are best read slowly.
+- id: building-brains-on-a-computer
+  title: Building Brains on a Computer
+  url: https://press.asimov.com/articles/brains
+  author: Max Schons
+  publication: Asimov Press
+  year: 2026
+  category: research
+  reading_minutes: 27
+  access: free
+  summary: A roadmap for brain emulation, covering how to record neural activity, map the wiring and simulate it, with estimates of compute and cost. Basic neuroscience is enough for the overview.
+  caveat: The timelines are very uncertain. The author also led a 2025 report on the field.
+- id: the-first-ten-years
+  title: The First Ten Years
+  url: https://www.gregorygundersen.com/blog/2025/01/30/first-ten-years/
+  author: Gregory Gundersen
+  publication: Personal blog
+  year: 2025
+  category: career
+  reading_minutes: 20
+  access: free
+  summary: A winding route from an architecture degree through web jobs to a PhD, with reflections on learning, persistence and finding your edge.
+  caveat: Based on personal experience; the argument about talent is not a research review. The reading time is an estimate.
