@@ -1,0 +1,68 @@
+date: '2026-11-29'
+picks:
+- id: what-turns-biologys-wheels
+  title: What Physical ‘Life Force’ Turns Biology’s Wheels?
+  url: https://www.quantamagazine.org/what-physical-life-force-turns-biologys-wheels-20260420/
+  author: Natalie Wolchover
+  publication: Quanta Magazine
+  year: 2026
+  category: research
+  reading_minutes: 10
+  access: free
+  summary: How the rotary motor that spins bacterial flagella works, from protons turning small rings of protein to the shape change that reverses its direction. It connects recent structural imaging and experiments to the physics of the proton motive force. Basic cell biology is enough.
+  caveat: The reading time is an estimate. This is a column that presents the mechanism as finally understood, while some of the supporting results date only to 2025 and 2026.
+- id: what-keeps-the-lights-on
+  title: What Keeps the Lights On
+  url: https://www.thenewatlantis.com/publications/how-electricity-system-works
+  author: Charles C. Mann
+  publication: The New Atlantis
+  year: 2025
+  category: explainer
+  reading_minutes: 18
+  access: free
+  summary: A tour of the North American power grid, covering early power stations and utilities, the separate interconnections, the constant work of keeping supply and demand balanced, and how the 2003 blackout cascaded. No power engineering background is needed.
+  caveat: It also argues for particular energy and permitting policy. Its demand and new-generation figures are forecasts as of 2025. The reading time is the page's own estimate.
+- id: undark-and-the-radium-girls
+  title: Undark and the Radium Girls
+  url: https://www.damninteresting.com/undark-and-the-radium-girls/
+  author: Alan Bellows
+  publication: Damn Interesting
+  year: 2006
+  category: retrospective
+  reading_minutes: 12
+  access: free
+  summary: In the 1920s, women painting watch dials with radium paint fell gravely ill while their employer concealed the danger. The story follows the altered safety report, the lawsuit and settlement, and the case's later influence on industrial safety and occupational disease law. No science background is needed.
+  caveat: A narrative retelling first published in 2006, with only brief coverage of the radiation science and later legal effects. Some links in its source list are affiliate links. The reading time is an estimate.
+- id: running-the-trusting-trust-compiler
+  title: Running the “Reflections on Trusting Trust” Compiler
+  url: https://research.swtch.com/nih
+  author: Russ Cox
+  publication: research!rsc
+  year: 2023
+  category: technical
+  reading_minutes: 15
+  access: partial
+  summary: Ken Thompson's famous lecture described a compiler that hides a login backdoor and reinserts it when compiling itself. Cox builds up the idea from self-reproducing programs, then runs code obtained from Thompson on an early Unix compiler. Best with some familiarity with C and how compilers are bootstrapped.
+  caveat: The article is free, but only the portion through the working backdoor was checked in full text; the later history and discussion of defences were not. The reading time is an estimate.
+- id: golden-age-of-vaccine-development
+  title: The golden age of vaccine development
+  url: https://worksinprogress.co/issue/the-golden-age-of-vaccine-development/
+  author: Saloni Dattani
+  publication: Works in Progress
+  year: 2026
+  category: research
+  reading_minutes: 22
+  access: free
+  summary: Traces vaccine design from Jenner's fortunate use of cowpox through cell culture, electron microscopy and genome sequencing to structure-guided and mRNA vaccines. It shows how each new tool widened what researchers could target. School-level biology helps.
+  caveat: The author is an editor at the magazine. The essay takes an optimistic view in favour of continued investment and gives little space to safety debates, cost or regulation. The reading time is an estimate.
+- id: a-series-of-ever-bigger-problems
+  title: A series of ever-bigger problems
+  url: https://archive.thorstenball.com/p/a-series-of-ever-bigger-problems/
+  author: Thorsten Ball
+  publication: Register Spill
+  year: 2023
+  category: career
+  reading_minutes: 5
+  access: free
+  summary: A short personal essay describing engineering growth as taking responsibility for progressively larger problems, from tickets to whole areas and eventually deciding what those areas should be. The author applies the same lens to interviews and choosing what to do next.
+  caveat: An informal, anecdotal post that the author says is not definitive, drawing largely on his experience at one company, where he worked when writing it. The reading time is an estimate.
