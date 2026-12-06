@@ -1,0 +1,57 @@
+date: '2026-12-06'
+picks:
+- id: the-fermi-paradox
+  title: The Fermi Paradox
+  url: https://waitbutwhy.com/2014/05/fermi-paradox.html
+  author: Tim Urban
+  publication: Wait But Why
+  year: 2014
+  category: explainer
+  reading_minutes: 24
+  access: free
+  summary: Starts from rough counts of stars and planets to ask why, if intelligent life is common, we have seen no sign of it. It sorts the proposed answers into two groups and works through the Great Filter idea and about a dozen possible explanations. Written for general readers, with basic astronomy defined along the way.
+  caveat: The civilisation estimates rest on openly speculative guesses, and the planet figures date from 2013-2014, so they are outdated. Some links in it are old. The reading time is the page's own estimate.
+- id: therac-25-accidents
+  title: An Investigation of the Therac-25 Accidents
+  url: https://web.mit.edu/6.033/2004/wwwdocs/papers/Therac_1.html
+  author: Nancy Leveson and Clark S. Turner
+  publication: IEEE Computer (reprint at MIT)
+  year: 1993
+  category: retrospective
+  reading_minutes: 19
+  access: free
+  summary: A classic account of the radiation therapy machine whose software and weak safety design led to serious overdoses in 1985-1987. This first part covers the machine's design, the manufacturer's safety analysis, the first two accidents and the company's response. It is aimed at engineers, with only basic radiation concepts needed.
+  caveat: Published in 1993; the authors had no access to the manufacturer's internal software records and say the available documents may be wrong. Dose figures are estimates, and the cause of one accident is the authors' inference. This is Part I of two pages, and I read only this part. The reading time is my estimate.
+- id: ancient-weapons-in-your-immune-system
+  title: The Ancient Weapons Active in Your Immune System Today
+  url: https://www.quantamagazine.org/the-ancient-weapons-active-in-your-immune-system-today-20260415/
+  author: Viviane Callier
+  publication: Quanta Magazine
+  year: 2026
+  category: research
+  reading_minutes: 13
+  access: free
+  summary: Shows how defences that bacteria use against viruses, beyond CRISPR, turn out to have counterparts in human innate immunity, such as the cGAS-STING pathway. It also asks why some of these defences were inherited by animals and plants and others were not. Basic cell biology is enough.
+  caveat: Reports recent and still-developing research, and some evolutionary explanations are speculative. Most people quoted work on the studies discussed. The reading time is my estimate.
+- id: intels-475-million-error
+  title: 'Intel''s $475 million error: the silicon behind the Pentium division bug'
+  url: https://www.righto.com/2024/12/this-die-photo-of-pentium-shows.html
+  author: Ken Shirriff
+  publication: Ken Shirriff's blog
+  year: 2024
+  category: technical
+  reading_minutes: 35
+  access: partial
+  summary: Reads the 1994 Pentium division flaw directly off a die photo, explaining floating-point numbers, the SRT division method and the lookup table that had missing entries. It then shows why the bug was so rare and how it was fixed. Best with some computer architecture background.
+  caveat: Much of the circuit analysis is the author's inference from die photos, and he disputes Intel's own explanation and one engineer's account. I could read only part of the page in full text. The reading time is a rough estimate.
+- id: you-and-your-research
+  title: You and Your Research
+  url: https://www.cs.princeton.edu/~jrex/teaching/spring2005/fft/hamming.html
+  author: Richard W. Hamming
+  publication: Bellcore colloquium transcript
+  year: 1986
+  category: career
+  reading_minutes: 50
+  access: partial
+  summary: A famous 1986 talk by a retired Bell Labs mathematician on why some scientists do important work and most do not. It covers choosing important problems, steady effort, tolerating ambiguity and presenting your results. No technical background is needed.
+  caveat: Built on one person's anecdotes of successful scientists, so it is open to selection bias, and several stories are unverified. I read only the first part in full text. The reading time is my estimate.
