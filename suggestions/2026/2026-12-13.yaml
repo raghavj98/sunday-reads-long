@@ -1,0 +1,57 @@
+date: '2026-12-13'
+picks:
+- id: iron-how-did-they-make-it-mining
+  title: 'Collections: Iron, How Did They Make It? Part I, Mining'
+  url: https://acoup.blog/2020/09/18/collections-iron-how-did-they-make-it-part-i-mining/
+  author: Bret Devereaux
+  publication: A Collection of Unmitigated Pedantry
+  year: 2020
+  category: explainer
+  reading_minutes: 25
+  access: free
+  summary: A historian starts a series on pre-industrial iron at the mine, covering which ores people used, how they found and dug them, who did the work and how the rock was prepared for smelting. It corrects familiar fantasy and film images of ironworking. No background is needed.
+  caveat: The focus is Roman, Mediterranean and European practice, with a shared bibliography instead of footnotes. This is only the first part of a longer series. The reading time is the page's own estimate.
+- id: how-nat-traversal-works
+  title: How NAT traversal works
+  url: https://tailscale.com/blog/how-nat-traversal-works/
+  author: David Anderson
+  publication: Tailscale blog
+  year: 2020
+  category: technical
+  reading_minutes: 30
+  access: free
+  summary: Builds up, one obstacle at a time, how two machines hidden behind firewalls and address translators can still talk directly to each other. Along the way it covers STUN, relays, a neat use of the birthday paradox and why IPv6 does not remove every problem. Basic knowledge of IP, ports and UDP is needed.
+  caveat: Written by the vendor of a networking product, using its own design as the worked example. Some figures and version details date from 2020. The reading time is an estimate.
+- id: duponts-deadly-deceit
+  title: 'DuPont''s deadly deceit: The decades-long cover-up behind the "world''s most slippery material"'
+  url: https://www.salon.com/2016/01/04/teflons_toxic_legacy_partner/
+  author: Sharon Kelly
+  publication: Salon
+  year: 2016
+  category: retrospective
+  reading_minutes: 25
+  access: free
+  summary: Follows PFOA, a chemical used to make Teflon, from early signs of toxicity inside DuPont to contaminated drinking water, lawsuits and a court-appointed science panel. It also explains why United States chemical law did so little to stop it. No chemistry is needed.
+  caveat: Originally published by Earth Island Journal. It leans on plaintiffs' lawyers and advocacy groups, with little from DuPont. The policy section is out of date, as the federal chemicals law was amended in mid-2016. The reading time is the page's own estimate.
+- id: mighty-mitochondria
+  title: 'Mighty mitochondria: Cell powerhouses harnessed for healing'
+  url: https://knowablemagazine.org/content/article/technology/2025/mitochondrial-therapy-to-treat-damaged-organs
+  author: Jackie Rocheleau
+  publication: Knowable Magazine
+  year: 2025
+  category: research
+  reading_minutes: 8
+  access: free
+  summary: Researchers are testing whether injecting healthy mitochondria can rescue tissue starved of blood and oxygen, in hearts, brains and donor organs. The piece moves from animal experiments to early human trials and includes doubts about how it works. School-level cell biology is enough.
+  caveat: Human evidence is very small, including 10 treated infants compared with 14 historical controls, and the mechanism is unclear. Several people quoted run the studies described. The reading time is an estimate.
+- id: how-i-learned-to-program
+  title: How I learned to program
+  url: https://danluu.com/learning-to-program/
+  author: Dan Luu
+  publication: Personal blog
+  year: 2016
+  category: career
+  reading_minutes: 45
+  access: free
+  summary: A long, candid account of an uneven route from electrical engineering into software, through early failures, chip work, large tech companies and independent study. The recurring theme is that habits such as persistence and debugging mattered more than any one language, and that luck played a part. Some programming background helps.
+  caveat: One person's recollection, which the author himself calls messy and short on advice. Some links are affiliate or referral links. The year comes from the site's archive list, and the reading time is an estimate.
