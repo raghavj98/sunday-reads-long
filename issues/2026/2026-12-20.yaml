@@ -1,0 +1,57 @@
+date: '2026-12-20'
+picks:
+- id: a-shallow-dive-into-open-source-chip-design
+  title: A shallow dive into open-source chip design
+  url: https://vitalik.eth.limo/general/2026/11/26/a_shallow_dive_into_open-source_chip_design.html
+  author: Vitalik Buterin
+  publication: Personal blog
+  year: 2026
+  category: technical
+  reading_minutes: 28
+  access: free
+  summary: 'Follows a toy circuit through every layer of chip design, from a hardware description language to gate netlists, layout geometry and the masks a foundry uses. Along the way it explains how transistors, logic gates, memory and clocks work, and where openness runs out in practice: proprietary process details and mask corrections at the fab. It ends with an argument for chips that can be inspected down to the layout. Some digital logic background helps.'
+  caveat: The page carries no byline; authorship is inferred from the blog's domain. The ending is opinion and prediction, and several figures (feature-size claims, the efficiency cost of secure hardware) are given without sources. Status claims about specific open fabs may date quickly. The reading time is my estimate.
+- id: 21-lessons-from-14-years-at-google
+  title: 21 Lessons From 14 Years at Google
+  url: https://addyosmani.com/blog/21-lessons/
+  author: Addy Osmani
+  publication: AddyOsmani.com
+  year: 2026
+  category: career
+  reading_minutes: 12
+  access: free
+  summary: A veteran engineer distils fourteen years at one large company into 21 short lessons, arguing that career growth depends as much on people, alignment and handling ambiguity as on coding skill. Themes include favouring clarity over cleverness, shipping early, deleting rather than adding, and making your work visible. It reads as a compact checklist of career habits.
+  caveat: Personal opinion drawn from a single large employer, with no data behind it; it may not carry over to small companies. The author has since moved to an AI company and the page promotes his book and newsletter, which may colour the passages on AI tools. The reading time is my estimate.
+- id: sixty-years-later-thalidomide-is-still-with-us
+  title: Sixty Years Later, and Thalidomide Is Still With Us
+  url: https://www.scientificamerican.com/article/sixty-years-later-and-thalidomide-is-still-with-us/
+  author: Lost Women of Science, hosted by Katie Hafner
+  publication: Scientific American
+  year: 2024
+  category: retrospective
+  reading_minutes: 25
+  access: free
+  summary: 'Revisits the 1960s thalidomide disaster through the regulator who kept the drug off the US market, and follows what happened afterwards: reforms to drug testing and informed consent, the companies involved, and American survivors who are still seeking recognition. It closes with the drug''s later medical uses. No background is needed.'
+  caveat: This is an audio-feature transcript with some misspelled names, and it promotes a related book. The publication year is inferred from the text, as no date appears on the page. Statements about survivors and lawsuits date from 2024, and some figures are uncited. The what-if about opioids is speculation. The reading time is my estimate.
+- id: the-ai-revolution-the-road-to-superintelligence
+  title: 'The AI Revolution: The Road to Superintelligence'
+  url: https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html
+  author: Tim Urban
+  publication: Wait But Why
+  year: 2015
+  category: explainer
+  reading_minutes: 38
+  access: free
+  summary: A stick-figure-illustrated tour of why technological progress may be accelerating faster than intuition suggests, and of the difference between narrow AI, human-level AI and superintelligence. It then looks at how researchers might try to build smarter machines, such as copying the brain or simulating evolution. It is the first of two parts and needs no technical background.
+  caveat: 'Written in 2015 as an enthusiast''s case: the timelines, hardware estimates and reliance on Kurzweil''s accelerating-returns argument are dated and contested. The reading time is the page''s own estimate.'
+- id: how-to-build-a-strep-a-vaccine
+  title: How to Build a Strep A Vaccine
+  url: https://press.asimov.com/articles/strep
+  author: Eva Amsen
+  publication: Asimov Press
+  year: 2026
+  category: research
+  reading_minutes: 17
+  access: free
+  summary: Explains why a vaccine against Strep A, the bacterium behind strep throat and rheumatic heart disease, has stalled for decades, from an old regulatory chill to the bacterium's many surface-protein variants. It compares the main candidate designs, including peptide, conjugate and mRNA approaches. It argues that funding rather than science is the main bottleneck. Basic immunology is enough.
+  caveat: The piece leans towards advocacy on funding. Trial status is as of April 2026 and may have changed, and some figures come from sources I did not check. The reading time is the page's own.
