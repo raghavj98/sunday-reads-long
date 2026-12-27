@@ -1,0 +1,46 @@
+date: '2026-12-27'
+picks:
+- id: the-challenger-disaster-a-case-of-subjective-engineering
+  title: 'The Challenger Disaster: A Case of Subjective Engineering'
+  url: https://spectrum.ieee.org/tech-history/heroic-failures/the-space-shuttle-a-case-of-subjective-engineering
+  author: Trudy E. Bell and Karl Esch
+  publication: IEEE Spectrum
+  year: 1989
+  category: retrospective
+  reading_minutes: 14
+  access: free
+  summary: 'Argues that the 1986 shuttle loss grew out of an organisational habit: NASA distrusted statistical risk analysis and relied on design judgement, so it never gathered the flight data that might have exposed the danger. It shows how internal estimates of failure odds ranged from roughly 1 in 100 to 1 in 100,000, and how that culture met schedule and budget pressure. No spaceflight background is needed.'
+  caveat: Originally printed in 1989 and republished in 2016, so its figures and its look ahead to a space station are historical, and it predates the 2003 Columbia loss. The causal argument is the authors' framing, and several quoted sources were NASA insiders. The 2016 editor's note miscounts the anniversary. The page states the 14 minute reading time.
+- id: how-we-fixed-the-ozone-layer
+  title: How we fixed the ozone layer
+  url: https://worksinprogress.co/issue/how-we-fixed-the-ozone-layer/
+  author: Hannah Ritchie
+  publication: Works in Progress
+  year: 2021
+  category: explainer
+  reading_minutes: 16
+  access: free
+  summary: Explains why stratospheric ozone matters, how chemists traced its thinning to CFCs, and how the 1985 discovery of the Antarctic ozone hole led to the Montreal Protocol. It reports how far the use of ozone-depleting chemicals has fallen since and asks whether the same approach could work for climate change. Basic school chemistry is enough.
+  caveat: 'Written in 2021: the 99.7% reduction figure, recovery dates and warming projections may have been updated since. Sourcing leans heavily on the author''s own organisation, Our World in Data, and the story is told as a near-unqualified success. The reading time is my estimate.'
+- id: seven-wonders-of-biology
+  title: Seven Wonders of Biology
+  url: https://press.asimov.com/articles/seven-wonders
+  author: Niko McCarty
+  publication: Asimov Press
+  year: 2025
+  category: research
+  reading_minutes: 10
+  access: free
+  summary: 'Revisits a 1983 essay by physician Lewis Thomas that listed seven natural wonders, and updates each with four decades of biology: heat-loving microbes, CRISPR, bacterial navigation, prions, brain-wiring maps of worms and flies, and social insects. It closes with the author''s thoughts on how biology keeps getting both simpler and more powerful. Basic biology is enough.'
+  caveat: Partly personal reflection, and the author is a founding editor of the publication that runs it. Predictions such as lab-grown eggs arriving within a few years and some figures, for example the share of known life that beetles make up, are given without sources I checked. I did not read the 1983 original. The reading time is the page's own.
+- id: lots-of-brief-thoughts-on-software-engineering
+  title: Lots of brief thoughts on Software Engineering
+  url: https://www.lesswrong.com/posts/KaxkvZ5JD4LRyQtX9/lots-of-brief-thoughts-on-software-engineering
+  author: Yair Halberstadt
+  publication: LessWrong
+  year: 2025
+  category: career
+  reading_minutes: 16
+  access: free
+  summary: A backend engineer with about eight years across companies of very different sizes gathers short opinions on choosing languages, microservices, function design, testing, code review, what marks a strong developer and how to steer a career. Each is a rule of thumb you can agree or argue with. It suits anyone who writes software for a living.
+  caveat: Opinion from one person's background, with no frontend, safety-critical or very large scale experience, and some takes are deliberately provocative. Comments partly dispute the microservices section. The reading time is my estimate.
