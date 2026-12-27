@@ -2,6 +2,7 @@
 """Build the static site from issues/ into _site/."""
 import argparse
 import datetime as dt
+import itertools
 import shutil
 from pathlib import Path
 
@@ -17,6 +18,18 @@ def pretty(date):
     return f"{d.day} {d:%B %Y}"
 
 
+def short(date):
+    d = dt.date.fromisoformat(date)
+    return f"{d.day} {d:%b}"
+
+
+def by_month(issues):
+    """[("December 2026", [date, ...]), ...] in the order the issues are given."""
+    month = lambda date: f"{dt.date.fromisoformat(date):%B %Y}"
+    return [(m, list(dates)) for m, dates in
+            itertools.groupby((i["date"] for i in issues), key=month)]
+
+
 def build(issues_dir, out, site_url):
     issues = reads.load_tree(issues_dir)[::-1]
     out = Path(out)
@@ -25,17 +38,19 @@ def build(issues_dir, out, site_url):
     env = Environment(loader=FileSystemLoader(ROOT / "site/templates"),
                       autoescape=True, undefined=StrictUndefined)
     env.filters["pretty"] = pretty
-    common = {"categories": reads.CATEGORIES, "site_url": site_url.rstrip("/")}
+    env.filters["short"] = short
+    common = {"categories": reads.CATEGORIES, "site_url": site_url.rstrip("/"),
+              "months": by_month(issues)}
 
     def page(template, target, **ctx):
         target = out / target
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(env.get_template(template).render(**common, **ctx), encoding="utf-8")
 
-    page("index.html", "index.html", latest=issues[:1], root="")
-    page("archive.html", "archive/index.html", issues=issues, root="../")
+    page("index.html", "index.html", issues=issues, current=None, root="")
     for issue in issues:
-        page("issue.html", f"issues/{issue['date']}/index.html", issue=issue, root="../../")
+        page("issue.html", f"issues/{issue['date']}/index.html", issue=issue,
+             current=issue["date"], root="../../")
     page("feed.xml", "feed.xml", issues=issues[:20])
     shutil.copytree(ROOT / "site/static", out / "static")
     return len(issues)

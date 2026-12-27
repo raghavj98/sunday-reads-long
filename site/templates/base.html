@@ -10,9 +10,24 @@
 <body>
 <header>
   <a class="brand" href="{{ root }}./">Sunday Long Reads</a>
-  <nav><a href="{{ root }}./">Latest</a> <a href="{{ root }}archive/">All reads</a> <a href="{{ root }}feed.xml">Feed</a></nav>
+  <nav><a href="{{ root }}./">All reads</a> <a href="{{ root }}feed.xml">Feed</a></nav>
 </header>
+<div class="layout">
+{% if months %}
+<aside>
+<nav aria-label="Reads by date">
+{% for month, dates in months %}
+<h2>{{ month }}</h2>
+<ul>
+{% for date in dates %}<li><a href="{{ root }}issues/{{ date }}/"{% if date == current %} aria-current="page"{% endif %}>{{ date | short }}</a></li>
+{% endfor %}
+</ul>
+{% endfor %}
+</nav>
+</aside>
+{% endif %}
 <main>{% block main %}{% endblock %}</main>
+</div>
 <footer>A curated list of long-form writing. Summaries are drafted with AI help; check the original.</footer>
 </body>
 </html>

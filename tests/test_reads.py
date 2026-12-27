@@ -140,8 +140,14 @@ class Build(unittest.TestCase):
             (root / "issues/2030").mkdir(parents=True)
             (root / PATH).write_text(yaml.safe_dump(issue(pick(1, title="<script>x</script>"))))
             self.assertEqual(build.build(root / "issues", root / "out", "https://e.test"), 1)
-            for name in ("index.html", "archive/index.html", "feed.xml"):
+            for name in ("index.html", "feed.xml"):
                 self.assertNotIn("<script>x", (root / "out" / name).read_text())
+
+    def test_sidebar_groups_dates_by_month(self):
+        dates = ["2030-02-03", "2030-01-27", "2030-01-20", "2029-01-07"]
+        self.assertEqual(build.by_month([{"date": d} for d in dates]),
+                         [("February 2030", dates[:1]), ("January 2030", dates[1:3]),
+                          ("January 2029", dates[3:])])
 
     def test_empty_site(self):
         with tempfile.TemporaryDirectory() as d:
