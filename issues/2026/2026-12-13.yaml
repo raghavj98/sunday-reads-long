@@ -1,0 +1,51 @@
+date: '2026-12-13'
+picks:
+- id: iron-how-did-they-make-it-mining
+  title: 'Collections: Iron, How Did They Make It? Part I, Mining'
+  url: https://acoup.blog/2020/09/18/collections-iron-how-did-they-make-it-part-i-mining/
+  author: Bret Devereaux
+  publication: A Collection of Unmitigated Pedantry
+  year: 2020
+  category: explainer
+  reading_minutes: 25
+  access: free
+  summary: A historian starts a series on pre-industrial iron at the mine, covering which
+    ores people used, how they found and dug them, who did the work and how the rock was prepared
+    for smelting. It corrects familiar fantasy and film images of ironworking. No background
+    is needed.
+  caveat: The focus is Roman, Mediterranean and European practice, with a shared bibliography
+    instead of footnotes. This is only the first part of a longer series. The reading time
+    is the page's own estimate.
+- id: duponts-deadly-deceit
+  title: 'DuPont''s deadly deceit: The decades-long cover-up behind the "world''s most slippery
+    material"'
+  url: https://www.salon.com/2016/01/04/teflons_toxic_legacy_partner/
+  author: Sharon Kelly
+  publication: Salon
+  year: 2016
+  category: retrospective
+  reading_minutes: 25
+  access: free
+  summary: Follows PFOA, a chemical used to make Teflon, from early signs of toxicity inside
+    DuPont to contaminated drinking water, lawsuits and a court-appointed science panel. It
+    also explains why United States chemical law did so little to stop it. No chemistry is
+    needed.
+  caveat: Originally published by Earth Island Journal. It leans on plaintiffs' lawyers and
+    advocacy groups, with little from DuPont. The policy section is out of date, as the federal
+    chemicals law was amended in mid-2016. The reading time is the page's own estimate.
+- id: mighty-mitochondria
+  title: 'Mighty mitochondria: Cell powerhouses harnessed for healing'
+  url: https://knowablemagazine.org/content/article/technology/2025/mitochondrial-therapy-to-treat-damaged-organs
+  author: Jackie Rocheleau
+  publication: Knowable Magazine
+  year: 2025
+  category: research
+  reading_minutes: 8
+  access: free
+  summary: Researchers are testing whether injecting healthy mitochondria can rescue tissue
+    starved of blood and oxygen, in hearts, brains and donor organs. The piece moves from
+    animal experiments to early human trials and includes doubts about how it works. School-level
+    cell biology is enough.
+  caveat: Human evidence is very small, including 10 treated infants compared with 14 historical
+    controls, and the mechanism is unclear. Several people quoted run the studies described.
+    The reading time is an estimate.
